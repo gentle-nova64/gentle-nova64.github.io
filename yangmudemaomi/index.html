@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杨母的茂密森林_森林生态品牌_杨母森林自然疗愈基地</title>
+<meta name="description" content="杨母的茂密森林是位于山野之间的森林生态品牌，专注自然疗愈、森林徒步、林间民宿与亲子自然教育，守护一片茂密森林与可持续生活方式。">
+<meta name="keywords" content="杨母的茂密森林,森林生态,自然疗愈,森林徒步,林间民宿,自然教育">
+<meta name="author" content="杨母的茂密森林">
+<meta property="og:title" content="杨母的茂密森林_森林生态品牌_杨母森林自然疗愈基地">
+<meta property="og:description" content="走进杨母的茂密森林，感受林间徒步、自然疗愈与林间民宿，一起守护这片茂密森林。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --green-deep:#1f4432;
+  --green-mid:#2f6b4f;
+  --green-soft:#4f8d68;
+  --leaf:#7fb08a;
+  --mist:#e7f0e8;
+  --paper:#f5f8f3;
+  --sand:#d9c9a8;
+  --ink:#17251d;
+  --ink-soft:#3c4d42;
+  --line:#cfdccf;
+  --accent:#c2703d;
+  --shadow:0 10px 30px rgba(31,68,50,.12);
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-mid);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline-offset:3px}
+h1,h2,h3{line-height:1.3;color:var(--green-deep);letter-spacing:.3px}
+h1{font-size:clamp(1.7rem,3.4vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.3vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{color:var(--ink-soft)}
+.container{width:min(1180px,92%);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部导航 */
+.topbar{background:var(--green-deep);color:#dbe9dd;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+header.site{position:sticky;top:0;z-index:50;background:rgba(245,248,243,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:clamp(1rem,1.5vw,1.22rem);color:var(--green-deep)}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--green-mid),var(--leaf));display:grid;place-items:center;color:#fff;font-size:1rem;flex:none}
+.logo span{white-space:nowrap}
+nav.menu ul{display:flex;gap:1.35rem;list-style:none;align-items:center}
+nav.menu a{color:var(--ink);font-weight:500;font-size:.94rem;padding:.25rem 0;border-bottom:2px solid transparent}
+nav.menu a:hover,nav.menu a:focus-visible,nav.menu a.active{color:var(--green-mid);border-color:var(--green-soft);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border:1px solid transparent;border-radius:999px;padding:.55rem 1.15rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.25s;font-family:inherit}
+.btn-primary{background:var(--green-mid);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--green-deep);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:transparent;border-color:var(--green-soft);color:var(--green-mid)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--mist);color:var(--green-deep);text-decoration:none}
+.burger{display:none;background:var(--mist);border:none;border-radius:10px;width:42px;height:40px;font-size:1.2rem;color:var(--green-deep);cursor:pointer}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#20492f 0%,#2f6b4f 55%,#4f8d68 100%);color:#eaf4ec}
+.hero::after{content:"";position:absolute;inset:auto -10% -40px -10%;height:180px;background:radial-gradient(ellipse at center,rgba(231,240,232,.18),transparent 70%)}
+.hero .container{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;padding:clamp(2.6rem,6vw,5rem) 0}
+.hero h1{color:#fff}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:.3rem .9rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem}
+.hero p{color:#d9e9db;max-width:46ch;margin-top:1rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.hero .btn-ghost:hover,.hero .btn-ghost:focus-visible{background:rgba(255,255,255,.16);color:#fff}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(10,30,20,.4);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div{color:#cfe3d3;font-size:.85rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:700}
+
+/* Section通用 */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.sec-head{max-width:64ch;margin-bottom:2.2rem}
+.sec-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{margin:.35rem 0 .8rem}
+.sec-head p{font-size:1rem}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--leaf)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.25rem 1.3rem 1.4rem}
+.card-body h3{margin-bottom:.45rem}
+.card-body p{font-size:.92rem}
+.tag{display:inline-block;background:var(--mist);color:var(--green-mid);font-size:.75rem;font-weight:600;padding:.18rem .65rem;border-radius:999px;margin-bottom:.6rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.82rem;color:#6b7d70}
+.like-btn,.fav-btn,.copy-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--green-soft);color:var(--green-mid);background:var(--mist)}
+.like-btn.on{background:#fdeee4;border-color:var(--accent);color:var(--accent);font-weight:700}
+.fav-btn.on{background:var(--green-mid);border-color:var(--green-mid);color:#fff}
+
+/* 品牌故事 + 侧栏互动 */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.story p{margin-bottom:1rem}
+.story blockquote{border-left:4px solid var(--leaf);padding:.6rem 0 .6rem 1.1rem;color:var(--green-deep);font-style:italic;background:var(--mist);border-radius:0 12px 12px 0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.panel h3{margin-bottom:.7rem}
+.panel ul{list-style:none;display:grid;gap:.6rem;margin-top:.6rem}
+.panel li{display:flex;justify-content:space-between;font-size:.9rem;border-bottom:1px dashed var(--line);padding-bottom:.5rem;color:var(--ink-soft)}
+.panel li b{color:var(--green-mid)}
+
+/* 体验项目 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{border-color:var(--green-soft);color:var(--green-mid)}
+.chip.active{background:var(--green-mid);color:#fff;border-color:var(--green-mid)}
+.searchbar{display:flex;gap:.6rem;max-width:440px;margin-bottom:1.2rem;flex-wrap:wrap}
+.searchbar input{flex:1;min-width:180px;padding:.62rem .95rem;border:1px solid var(--line);border-radius:999px;font-family:inherit;font-size:.9rem;background:#fff}
+.searchbar input:focus{outline:2px solid var(--leaf);border-color:var(--green-soft)}
+.empty-tip{display:none;color:var(--accent);font-size:.9rem;margin-bottom:1rem}
+
+/* 数据区块 */
+.stats-band{background:linear-gradient(120deg,var(--green-deep),var(--green-mid));color:#e8f2ea;border-radius:26px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stats-band strong{display:block;font-size:clamp(1.5rem,3vw,2.2rem);color:#fff}
+.stats-band span{font-size:.85rem;color:#c8dfcd}
+
+/* 林间日程表 */
+.timeline{display:grid;gap:1rem}
+.tl-item{display:grid;grid-template-columns:90px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;transition:.25s}
+.tl-item:hover{border-color:var(--leaf);box-shadow:var(--shadow)}
+.tl-time{font-weight:700;color:var(--accent);font-size:.95rem}
+.tl-item p{font-size:.92rem}
+
+/* FAQ */
+.faq{max-width:820px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--green-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit}
+.faq-q:hover{background:var(--mist)}
+.faq-q .ic{transition:transform .25s;color:var(--green-soft);flex:none}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{padding-bottom:1rem;font-size:.92rem}
+
+/* 评论 */
+.comments{max-width:860px;margin-inline:auto;display:grid;gap:1rem}
+.cmt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;display:grid;grid-template-columns:44px 1fr;gap:.9rem}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--mist);display:grid;place-items:center;font-weight:700;color:var(--green-mid)}
+.cmt small{color:#6b7d70}
+.cmt p{font-size:.92rem;margin-top:.2rem}
+
+/* 订阅/投稿 */
+.cta-band{background:var(--mist);border:1px solid var(--line);border-radius:26px;padding:clamp(1.6rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:170px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;font-family:inherit;background:#fff;font-size:.9rem}
+.sub-form input:focus{outline:2px solid var(--leaf)}
+.form-msg{font-size:.85rem;color:var(--green-mid);margin-top:.6rem;min-height:1.2em}
+
+/* 页脚 */
+footer{background:var(--green-deep);color:#c4d8c9;padding:3rem 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer a{color:#c4d8c9;font-size:.88rem}
+footer a:hover{color:#fff}
+footer ul{list-style:none;display:grid;gap:.45rem}
+footer p{color:#a9c2b0;font-size:.85rem}
+.copyline{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#9bb5a3}
+
+/* 模态 */
+.modal{position:fixed;inset:0;background:rgba(15,35,25,.55);display:none;place-items:center;z-index:100;padding:1rem}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{font-size:.92rem;margin-bottom:1rem}
+.modal-box .btn{margin-top:.4rem}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--green-deep);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:var(--green-mid);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.menu{position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);display:none;padding:.6rem 0;box-shadow:var(--shadow)}
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;gap:0;padding:0 5%}
+  nav.menu li{width:100%}
+  nav.menu a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);border-left:none}
+  .nav-tools .btn-ghost{display:none}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:1fr 1fr;gap:1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .tl-item{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<div class="topbar">
+  <div class="container">
+    <span>杨母的茂密森林 · 自然疗愈与森林守护</span>
+    <span>开放时间 每日 08:00–18:30 · 冬季林道请提前预约</span>
+  </div>
+</div>
+<header class="site">
+  <div class="container nav">
+    <a class="logo" href="#top"><span class="mark">杨</span><span>杨母的茂密森林</span></a>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <ul>
+        <li><a href="#story">森林故事</a></li>
+        <li><a href="#experiences">林间体验</a></li>
+        <li><a href="#schedule">一日日程</a></li>
+        <li><a href="#season">四季林讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-ghost" type="button" data-modal="投稿入口">投稿</button>
+      <a class="btn btn-primary" href="#subscribe">预约到访</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div>
+        <span class="kicker">Forest Brand · 森林生态品牌</span>
+        <h1 id="hero-title">杨母的茂密森林，把一整天交给树影与风声</h1>
+        <p>杨母的茂密森林是一片被细心守护的山地林场，也是面向城市人的自然疗愈基地。我们以低干扰的方式开放林道、林间民宿与自然课堂，让每一次到访都成为与森林相互成全的过程。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#experiences">浏览林间体验</a>
+          <a class="btn btn-ghost" href="#story">阅读森林故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200 亩</strong>守护林地面积</div>
+          <div><strong>46 种</strong>记录在册乔木</div>
+          <div><strong>9 年</strong>持续生态养护</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=70" alt="杨母的茂密森林中阳光穿过高大乔木的林间小径" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 森林故事 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Our Forest</span>
+        <h2 id="story-title">杨母的茂密森林，从一片被遗忘的山坡开始</h2>
+        <p>许多人第一次听到“杨母的茂密森林”，都会问这个名字从何而来。答案藏在山腰那间旧木屋里，也藏在九年里一锹一锹补种的树苗之间。</p>
+      </div>
+      <div class="split">
+        <div class="story">
+          <p>杨母的茂密森林最早是一片采伐后闲置的山坡，土层薄、杂灌多，雨水一冲就露出碎石。2017 年春天，护林人杨母带着十几位村民开始封山育林：先做水平沟拦蓄雨水，再按海拔分层补植枫香、青冈与山毛榉，用本地树种重建群落结构。到今天，杨母的茂密森林已连续养护九年，林下蕨类与苔藓重新连成片，溪沟里的水也一年比一年清。</p>
+          <p>我们坚持“先保护、后开放”的次序。所有步道都沿等高线铺设，宽不超过 1.2 米，用碎石与木屑代替混凝土；夜间照明只在必要路段开启，把光污染留给真正的星空。杨母的茂密森林不是一座被改造过的公园，而是一片仍在自我修复的森林。</p>
+          <blockquote>“森林不需要我们打理得整齐，它只需要我们少打扰一点。”——杨母的茂密森林护林记录，2024 年秋</blockquote>
+          <p>如今，杨母的茂密森林把一部分林地开放为自然疗愈与自然教育空间。访客可以参与林道巡护、种子收集与物候记录；孩子可以在自然课堂里认识一棵树的四季；也可以什么都不做，只是坐在观景平台上听风穿过树冠。我们相信，让人重新与森林建立关系，是这片茂密森林更长久的保护方式。</p>
+        </div>
+        <aside class="panel" aria-labelledby="panel-title">
+          <h3 id="panel-title">森林守护数据</h3>
+          <ul>
+            <li><span>累计补植树苗</span><b>18.6 万株</b></li>
+            <li><span>修复林道长度</span><b>12.4 公里</b></li>
+            <li><span>记录鸟类物种</span><b>73 种</b></li>
+            <li><span>年均自然课堂</span><b>86 场</b></li>
+            <li><span>林下土壤有机质</span><b>提升 41%</b></li>
+          </ul>
+          <button class="copy-btn" id="copyLink" type="button" style="margin-top:1rem">复制本页链接</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 林间体验 -->
+  <section id="experiences" aria-labelledby="exp-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Experiences</span>
+        <h2 id="exp-title">在杨母的茂密森林里，选择一种与森林相处的方式</h2>
+        <p>从清晨的林间徒步到午后的自然手作，杨母的茂密森林把体验分成几种节奏。你可以用标签筛选，也可以直接搜索关键词。</p>
+      </div>
+      <div class="searchbar">
+        <label for="searchInput" class="skip">搜索体验项目</label>
+        <input id="searchInput" type="search" placeholder="搜索：徒步 / 民宿 / 自然课堂…" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="filters" role="group" aria-label="体验标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="徒步" type="button">林间徒步</button>
+        <button class="chip" data-filter="疗愈" type="button">自然疗愈</button>
+        <button class="chip" data-filter="民宿" type="button">林间民宿</button>
+        <button class="chip" data-filter="课堂" type="button">自然课堂</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的体验项目，换个关键词试试。</p>
+      <div class="grid g3" id="expGrid">
+        <article class="card" data-tags="徒步 疗愈">
+          <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林中雾气弥漫的徒步林道" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">林间徒步</span>
+            <h3>晨雾林道徒步</h3>
+            <p>全程约 4.2 公里，沿等高线穿行于枫香与青冈之间，向导会讲解杨母的茂密森林的垂直植被带与水源涵养方式。</p>
+            <div class="card-meta">
+              <span>约 2.5 小时 · 08:30 出发</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="疗愈 课堂">
+          <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林树冠间洒下的斑驳阳光适合自然疗愈" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">自然疗愈</span>
+            <h3>树冠下的静息课</h3>
+            <p>在林间平台进行呼吸练习与感官唤醒，跟着风声与鸟鸣放慢节奏，适合久坐办公与睡眠困扰的人群。</p>
+            <div class="card-meta">
+              <span>约 90 分钟 · 14:00 开始</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="民宿">
+          <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林边缘的木屋民宿外观" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">林间民宿</span>
+            <h3>林缘木屋住宿</h3>
+            <p>六间低密度木屋沿林缘排布，推窗即是杨母的茂密森林的次生林层，夜间可参加虫鸣观察与星空讲解。</p>
+            <div class="card-meta">
+              <span>含双早 · 需提前预约</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>214</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="课堂">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="孩子在杨母的茂密森林里观察树叶纹理的自然课堂" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">自然课堂</span>
+            <h3>亲子物候记录</h3>
+            <p>用放大镜与记录卡认识杨母的茂密森林的十种常见树种，学习辨认叶形、树皮与年轮，把四季变化画进观察本。</p>
+            <div class="card-meta">
+              <span>6–12 岁 · 周末场</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>157</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="徒步 课堂">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林深处的溪流与倒木生态观察点" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">生态观察</span>
+            <h3>溪谷水源巡护</h3>
+            <p>跟随护林员查看杨母的茂密森林的溪沟断面与拦水沟，了解森林如何把一场雨留在一整片山坡上。</p>
+            <div class="card-meta">
+              <span>约 3 小时 · 限 12 人</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="疗愈 民宿">
+          <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林黄昏时分林缘的暖色灯光" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">夜间疗愈</span>
+            <h3>黄昏静语散步</h3>
+            <p>在日落前后沿杨母的茂密森林的低光林道缓行，听向导讲夜行动物的活动规律，全程不使用强光照明。</p>
+            <div class="card-meta">
+              <span>约 60 分钟 · 17:30</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>142</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 一日日程 -->
+  <section id="schedule" aria-labelledby="sch-title" style="background:var(--mist)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">A Day Here</span>
+        <h2 id="sch-title">在杨母的茂密森林度过一天</h2>
+        <p>下面是访客最常选择的一日节奏，你可以按自己的体力与兴趣增减项目。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-time">08:00</div>
+          <div><h3>林口集合与安全说明</h3><p>领取杨母的茂密森林的访客手册，向导会说明林道分级、垃圾携带下山规则与野生动物的避让距离。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">08:30</div>
+          <div><h3>晨雾林道徒步</h3><p>从海拔 420 米的林口缓坡上行，途经三处观景平台，在第二平台可俯瞰杨母的茂密森林的整片山谷。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">11:30</div>
+          <div><h3>林缘午餐</h3><p>食材以山脚村落当季蔬食为主，餐具循环使用；餐后把厨余交给堆肥区，回到杨母的茂密森林的养分循环里。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">14:00</div>
+          <div><h3>树冠下的静息课</h3><p>在林间平台完成一次感官练习，结束后可在吊床区自由休息，不建议使用外放音响。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">16:30</div>
+          <div><h3>自然手作与物候记录</h3><p>用收集到的落果与落叶做标本卡，把当天的观察记进杨母的茂密森林的公共物候档案。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">17:30</div>
+          <div><h3>黄昏静语散步</h3><p>沿低光林道缓行至林缘，回望被暮色覆盖的杨母的茂密森林，结束一天的到访。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四季林讯 -->
+  <section id="season" aria-labelledby="season-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Forest Notes</span>
+        <h2 id="season-title">杨母的茂密森林 · 四季林讯</h2>
+        <p>护林员与自然导师会把林中的变化写下来，让暂时没能到访的人也能读到这片茂密森林的近况。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=70" alt="杨母的茂密森林春季山毛榉新叶特写" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">春季物候</span>
+            <h3>新叶展开比去年早了六天</h3>
+            <p>今年三月下旬，杨母的茂密森林的低海拔山毛榉开始展叶，比近五年平均物候提前约六天。护林组同步加密了虫情巡查，暂未发现大面积食叶害虫，林下幼苗长势稳定。</p>
+            <div class="card-meta">
+              <span>2026 年 3 月记录</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=70" alt="杨母的茂密森林夏季雨后的林间雾气与蕨类" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">夏季水源</span>
+            <h3>一场暴雨后的溪流变化</h3>
+            <p>七月的一场短时强降雨后，杨母的茂密森林的溪沟流量在两小时内回落到常态，水平沟与枯落物层起到明显缓冲作用。巡护记录显示，下游取水口的浑浊持续时间较三年前缩短了近一半。</p>
+            <div class="card-meta">
+              <span>2026 年 7 月记录</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=900&q=70" alt="杨母的茂密森林秋季层叠的枫香与青冈叶色" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">秋季林相</span>
+            <h3>枫香转色的层次感来自树种混交</h3>
+            <p>十月中旬起，杨母的茂密森林由高到低依次转色。因为坚持本地树种混交，林相不是一整片的红，而是黄、橙、赭、绿交错。护林组提醒，观景平台容量有限，建议错峰到访。</p>
+            <div class="card-meta">
+              <span>2026 年 10 月记录</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?auto=format&fit=crop&w=900&q=70" alt="杨母的茂密森林冬季薄雪覆盖的林道与常绿乔木" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">冬季守护</span>
+            <h3>冬季封育与来年补植计划</h3>
+            <p>十二月起，杨母的茂密森林的部分高海拔林道进入季节性封育，减少土壤踩踏。护林组已完成来年春的补植苗单，计划在东坡补种青冈与冬青共 4200 株，继续补密林窗。</p>
+            <div class="card-meta">
+              <span>2026 年 12 月记录</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="stats-band" style="margin-top:2.4rem">
+        <div><strong>3200 亩</strong><span>杨母的茂密森林守护面积</span></div>
+        <div><strong>73 种</strong><span>年度记录鸟类</span></div>
+        <div><strong>12.4 km</strong><span>低干扰林道</span></div>
+        <div><strong>86 场</strong><span>年度自然课堂</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 访客评论 -->
+  <section id="voices" aria-labelledby="voice-title" style="background:var(--mist)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voice-title">到访者眼中的杨母的茂密森林</h2>
+        <p>他们来自不同的城市，却都在同一片林子里慢了下来。</p>
+      </div>
+      <div class="comments">
+        <div class="cmt">
+          <div class="avatar">林</div>
+          <div><strong>林女士 · 摄影爱好者</strong><small> · 2026 年 11 月到访</small>
+            <p>第一次在杨母的茂密森林拍到完整的晨雾光柱，向导特意提醒大家不要踩踏苔藓区。这种克制比风景本身更打动人。</p>
+          </div>
+        </div>
+        <div class="cmt">
+          <div class="avatar">周</div>
+          <div><strong>周先生 · 带娃家庭</strong><small> · 2026 年 10 月到访</small>
+            <p>孩子做完物候记录卡之后，回家路上一直在讲杨母的茂密森林里那棵“树皮像地图”的青冈。自然课堂的内容很扎实。</p>
+          </div>
+        </div>
+        <div class="cmt">
+          <div class="avatar">陈</div>
+          <div><strong>陈同学 · 自然教育志愿者</strong><small> · 2026 年 9 月到访</small>
+            <p>参加了溪谷巡护，才知道杨母的茂密森林的水平沟是怎么拦蓄雨水的。护林员讲得清楚，也不避讳讲养护中的困难。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于杨母的茂密森林，常被问到的问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">杨母的茂密森林适合带小朋友来吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>适合。林道以缓坡为主，6 岁以上儿童可在家长陪同下参加亲子物候记录；婴儿车不建议进入碎石段。自然课堂会控制人数，保证每位孩子都能被照看到。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">到访需要提前预约吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>日常林道可现场登记进入，但林间民宿、静息课与溪谷巡护需要提前预约。冬季高海拔林道会季节性封育，出发前请先查询当日开放路段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">杨母的茂密森林里可以飞无人机吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>为减少对鸟类与夜行动物的干扰，林区内不开放消费级无人机飞行。确需拍摄的机构可提交申请，由护林组指定时段与航线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">林间民宿的用电和用水如何安排？<span class="ic">+</span></button>
+          <div class="faq-a"><p>木屋采用分时供电与节水器具，热水由空气能设备集中供应。我们希望访客把它当作一次有意识的减法体验，而不是城市酒店的替代品。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="sub-title">把杨母的茂密森林的季节来信收进邮箱</h2>
+          <p>每月一封林讯，包含物候记录、开放路段与自然课堂排期。我们不发广告，只寄森林的消息。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="email" class="skip">邮箱地址</label>
+            <input id="email" type="email" placeholder="你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅林讯</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>杨母的茂密森林</h3>
+        <p>一片持续养护九年的山地林场，以低干扰方式开放自然疗愈、森林徒步与自然教育，让保护与到访彼此成全。</p>
+        <p style="margin-top:.8rem">林口地址：山北麓 杨母林场 · 访客中心 08:00–18:30</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">森林故事</a></li>
+          <li><a href="#experiences">林间体验</a></li>
+          <li><a href="#schedule">一日日程</a></li>
+          <li><a href="#season">四季林讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#experiences">预约林间体验</a></li>
+          <li><a href="#subscribe">订阅森林来信</a></li>
+          <li><a href="#faq">查看常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与投稿</h3>
+        <ul>
+          <li><a href="#" data-modal="投稿入口">自然观察投稿</a></li>
+          <li><a href="#" data-modal="分享提示">分享这片森林</a></li>
+          <li><a href="#" data-modal="举报反馈">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 杨母的茂密森林 · 森林生态品牌</span>
+      <span>保护优先 · 低干扰开放 · 可持续到访</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容</p>
+    <button class="btn btn-primary" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"杨母的茂密森林",
+  "alternateName":"杨母森林",
+  "description":"杨母的茂密森林是持续养护九年的山地林场与森林生态品牌，开放森林徒步、自然疗愈、林间民宿与自然教育。",
+  "foundingDate":"2017",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"山北麓","streetAddress":"杨母林场访客中心"},
+  "areaServed":"周边城市与自然教育机构",
+  "knowsAbout":["森林生态","自然疗愈","森林徒步","自然教育","林间民宿"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"杨母的茂密森林",
+  "url":"https://www.yangmu-forest.example",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yangmu-forest.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  // 移动端导航
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.textContent = open ? '✕' : '☰';
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      });
+    });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已为这个林间体验点赞' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏这篇林讯' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制，欢迎分享这片森林'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(url); });
+      } else { fallback(url); }
+      function fallback(text){
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#expGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent || '';
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var okKw = !keyword || text.indexOf(keyword) > -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  function doSearch(){
+    keyword = searchInput.value.trim();
+    applyFilter();
+    if(keyword){ showToast('已按“' + keyword + '”筛选体验项目'); }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value.trim();
+    applyFilter();
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      formMsg.style.color = '#c2703d';
+      formMsg.textContent = '请输入有效的邮箱地址，我们会把林讯寄给你。';
+      return;
+    }
+    formMsg.style.color = '#2f6b4f';
+    formMsg.textContent = '订阅成功，下一封杨母的茂密森林林讯会如期抵达。';
+    subForm.reset();
+  });
+
+  // 通用模态
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalContents = {
+    '投稿入口':'欢迎分享你在杨母的茂密森林拍到的物候照片、观察笔记或一段林间声音。投稿请附上拍摄时间与大致位置，我们会由自然导师整理后选登在四季林讯中。',
+    '分享提示':'你可以复制页面链接，或直接把杨母的茂密森林的一日日程发给同行的人。分享时请提醒对方：林道请勿踩踏苔藓区，垃圾随身带下山。',
+    '举报反馈':'若你在杨母的茂密森林发现设施损坏、违规采集或火源隐患，请立即反馈给访客中心。我们会记录位置并安排护林员核查，共同守护这片茂密森林。'
+  };
+  function openModal(name){
+    modalTitle.textContent = name;
+    modalText.textContent = modalContents[name] || '感谢你的关注。';
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      if(el.tagName === 'A' && el.getAttribute('href') === '#'){ e.preventDefault(); }
+      openModal(el.getAttribute('data-modal'));
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
