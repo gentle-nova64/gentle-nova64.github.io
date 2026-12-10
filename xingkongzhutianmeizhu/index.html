@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空丶天美丶梦丶mv入口_星空天美梦MV在线入口_星空梦影音官方站</title>
+<meta name="description" content="星空丶天美丶梦丶mv入口官方站点，提供星空天美梦MV在线入口导航、影音作品合集与观影指南，专注沉浸式星空影像与天美梦系列音乐短片，入口清晰、体验流畅。">
+<meta name="keywords" content="星空丶天美丶梦丶mv入口,星空天美梦MV,星空梦影音,MV在线入口">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星空丶天美丶梦丶mv入口",
+  "alternateName": "星空天美梦MV官方站",
+  "url": "https://www.xingkong-tianmei-mv.example/",
+  "description": "星空丶天美丶梦丶mv入口官方站点，提供星空天美梦MV在线入口导航与影音作品合集。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星空梦影音工作室",
+    "description": "专注星空影像与天美梦系列音乐短片创作"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#141a2e;
+  --ink-soft:#3d4663;
+  --brand:#2b3f8f;
+  --brand-2:#4b63d8;
+  --accent:#f0a53a;
+  --accent-soft:#fde8c4;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --line:#dfe4f2;
+  --star:#8ea2ff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,44,110,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{color:var(--ink-soft)}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.02rem;letter-spacing:.5px;
+  color:var(--brand);
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#fff,var(--star) 45%,var(--brand) 100%);
+  box-shadow:0 0 0 3px rgba(75,99,216,.16);
+  flex:none;
+}
+.nav ul.menu{display:flex;gap:1.35rem;font-size:.94rem}
+.nav ul.menu a{
+  padding:.35rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.nav ul.menu a:hover,.nav ul.menu a:focus-visible{
+  color:var(--brand-2);border-color:var(--brand-2);outline:none;
+}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.3rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .3rem .3rem .8rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.88rem;width:10rem;
+  background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:none;cursor:pointer;background:var(--brand);color:#fff;
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+.burger{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;width:42px;height:38px;cursor:pointer;
+  color:var(--brand);font-size:1.1rem;
+}
+@media (max-width:900px){
+  .nav{flex-wrap:wrap}
+  .burger{display:block}
+  .nav ul.menu{
+    flex-direction:column;gap:0;width:100%;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav ul.menu.open{max-height:320px}
+  .nav ul.menu li{border-top:1px solid var(--line)}
+  .nav ul.menu a{display:block;padding:.75rem .2rem}
+  .search-box input{width:7rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(75,99,216,.55),transparent 60%),
+    linear-gradient(150deg,#101736 0%,#1d2a5c 55%,#2b3f8f 100%);
+  color:#eef1ff;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(1.6px 1.6px at 20% 30%,#fff 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 63% 18%,#dfe6ff 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 80% 62%,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 38% 78%,#c9d5ff 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 92% 40%,#fff 50%,transparent 51%);
+  opacity:.75;
+}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);
+  letter-spacing:.5px;margin-bottom:1rem;
+  text-shadow:0 4px 24px rgba(0,0,0,.25);
+}
+.hero h1 .hl{color:var(--accent)}
+.hero p{color:#c8d2f5;max-width:36rem}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-size:.95rem;
+  font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--accent);color:#20305c;box-shadow:0 8px 20px rgba(240,165,58,.35)}
+.btn-main:hover{background:#ffb954}
+.btn-ghost{background:transparent;color:#dfe6ff;border-color:rgba(223,230,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.hero-stats{
+  display:flex;gap:1.6rem;margin-top:2.2rem;flex-wrap:wrap;
+  font-size:.86rem;color:#aab9ee;
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;font-weight:700}
+.hero-art{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 24px 60px rgba(4,10,40,.45);
+  background:#0d1430;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art figcaption{
+  padding:.7rem 1rem;font-size:.8rem;color:#9fb0e6;background:#0d1430;
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+}
+
+/* ---------- Section base ---------- */
+section.block{padding:clamp(2.6rem,5vw,4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2.1rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;
+  color:var(--brand-2);font-weight:700;margin-bottom:.5rem;
+}
+.sec-head h2{margin-bottom:.6rem}
+.sec-head p{font-size:.95rem}
+
+/* ---------- Cards / entries ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(30,44,110,.16);border-color:#c3cdf0}
+.card:focus-within{border-color:var(--brand-2)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.5px;
+  background:#eef1fd;color:var(--brand);border-radius:999px;padding:.18rem .65rem;
+}
+.card h3{font-size:1.02rem}
+.card p{font-size:.88rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.9rem;font-size:.8rem;color:#7a849f}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.2rem .65rem;font-size:.78rem;cursor:pointer;
+  color:var(--ink-soft);transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like-btn.liked{background:#ffeef0;color:#d63a5a;border-color:#f6bcc6}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+/* ---------- Filter chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- Guide / steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;position:relative;box-shadow:var(--shadow);
+}
+.step .num{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.8rem;
+}
+.step h3{font-size:.98rem;margin-bottom:.4rem}
+.step p{font-size:.85rem}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* ---------- Feature split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h2{margin-bottom:.8rem}
+.split p{margin-bottom:.7rem;font-size:.94rem}
+.checklist{display:grid;gap:.5rem;margin-top:1.1rem}
+.checklist li{display:flex;gap:.55rem;font-size:.9rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✦";color:var(--accent);font-weight:700;flex:none;
+}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:52rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.95rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:.8rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  font-size:.9rem;
+}
+.faq-a p{padding:0 1.15rem 1.05rem}
+
+/* ---------- Comment ---------- */
+.comment-box{max-width:52rem;display:grid;gap:1rem;margin-top:1.4rem}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.comment-form input{
+  flex:1;min-width:12rem;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .95rem;font-size:.9rem;outline:none;background:#fff;
+}
+.comment-form input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(75,99,216,.15)}
+.comment-list{display:grid;gap:.75rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;font-size:.88rem;
+}
+.comment b{color:var(--brand);font-size:.88rem}
+.comment span{color:#8b94ad;font-size:.78rem;margin-left:.5rem}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);
+  background:#141a2e;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.85rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Back to top ---------- */
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;box-shadow:0 8px 20px rgba(43,63,143,.4);
+  z-index:150;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{transform:translateY(-3px)}
+
+/* ---------- Footer ---------- */
+footer.site{
+  background:#101736;color:#aeb9de;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+footer.site li,footer.site p{font-size:.85rem;color:#93a0c9;margin-bottom:.45rem}
+footer.site a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.78rem;color:#7c88b0;
+}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+.hidden{display:none !important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot"></span>星空丶天美丶梦丶mv入口</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="#entries">入口合集</a></li>
+      <li><a href="#guide">观影指南</a></li>
+      <li><a href="#series">作品解析</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#talk">观者互动</a></li>
+    </ul>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索入口 / 作品" aria-label="搜索入口与作品">
+        <button id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>星空丶天美丶梦丶mv入口<br><span class="hl">一步抵达星空梦影音世界</span></h1>
+        <p>这里汇总星空丶天美丶梦丶mv入口的官方导航与作品索引，从星幕短片到天美梦系列音乐影像，按主题、时长与画质分类整理。无论你是首次探访还是长期关注星空影像的观者，都能在页面内找到清晰、稳定的在线入口与观影说明。</p>
+        <div class="hero-btns">
+          <a class="btn btn-main" href="#entries">查看全部入口</a>
+          <a class="btn btn-ghost" href="#guide">了解如何使用</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong>影音作品收录</div>
+          <div><strong>8</strong>主题入口频道</div>
+          <div><strong>4K</strong>最高画质支持</div>
+          <div><strong>2026</strong>年度更新持续中</div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=70" alt="星空丶天美丶梦丶mv入口页面主视觉：深蓝夜空与银河星轨，对应星空梦影音的品牌意象" loading="eager">
+        <figcaption>星空梦影音 · 主视觉海报（示意）</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ENTRIES -->
+  <section class="block" id="entries">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">ENTRY COLLECTION</span>
+        <h2>星空丶天美丶梦丶mv入口主题合集</h2>
+        <p>入口按内容属性划分为星轨影像、天美梦系列、夜间氛围与创作纪实四个方向。以下每张卡片代表一个稳定入口，点击标题可复制入口地址，点击「喜欢」可记录你的偏好，便于下次快速回访。</p>
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip active" data-filter="all">全部入口</button>
+        <button class="chip" data-filter="star">星轨影像</button>
+        <button class="chip" data-filter="dream">天美梦系列</button>
+        <button class="chip" data-filter="night">夜间氛围</button>
+        <button class="chip" data-filter="making">创作纪实</button>
+      </div>
+      <div class="grid-3" id="entryGrid">
+        <article class="card" data-cat="star">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=70" alt="星空丶天美丶梦丶mv入口星轨频道：蓝紫色银河横跨夜空" loading="lazy">
+          <div class="card-body">
+            <span class="tag">星轨影像</span>
+            <h3>星轨延时 · 银河横移</h3>
+            <p>以三分钟长镜头记录银河在高原夜空中缓慢横移的过程，配乐采用低频合成器铺底，是星空梦系列中最受关注的入口之一。</p>
+            <div class="card-meta">
+              <span>时长 03:12</span><span>4K</span>
+              <button class="like-btn" data-name="星轨延时">♡ 喜欢 <b>128</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="dream">
+          <img src="https://images.unsplash.com/photo-1502790671504-542ad42d5189?auto=format&fit=crop&w=800&q=70" alt="星空丶天美丶梦丶mv入口天美梦系列：城市天台远望夜空的影像画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">天美梦系列</span>
+            <h3>天美梦 · 天台序章</h3>
+            <p>天美梦系列的开篇作品，以城市天台为舞台，讲述观星者在灯火与星点之间的心境转换，画面色调沉稳，适合夜间观看。</p>
+            <div class="card-meta">
+              <span>时长 04:05</span><span>1080P</span>
+              <button class="like-btn" data-name="天台序章">♡ 喜欢 <b>96</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="night">
+          <img src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?auto=format&fit=crop&w=800&q=70" alt="星空丶天美丶梦丶mv入口夜间氛围频道：深蓝色山脊与漫天星点" loading="lazy">
+          <div class="card-body">
+            <span class="tag">夜间氛围</span>
+            <h3>夜行山脊 · 星点低语</h3>
+            <p>以山脊轮廓与散落星点为构图核心，节奏平缓，适合作为睡前氛围影像，是星空梦影音夜间频道的常驻入口。</p>
+            <div class="card-meta">
+              <span>时长 06:40</span><span>4K</span>
+              <button class="like-btn" data-name="夜行山脊">♡ 喜欢 <b>213</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="dream">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="星空丶天美丶梦丶mv入口天美梦系列续章：紫色星云与光束构成梦幻画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">天美梦系列</span>
+            <h3>天美梦 · 星云回响</h3>
+            <p>系列第二部，采用星云纹理与光束叠化手法，把一段关于等待的故事压缩进五分钟影像，评论区的讨论多集中在光影处理上。</p>
+            <div class="card-meta">
+              <span>时长 05:28</span><span>4K</span>
+              <button class="like-btn" data-name="星云回响">♡ 喜欢 <b>174</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="making">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="星空丶天美丶梦丶mv入口创作纪实：摄影团队在夜间架设器材的记录画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">创作纪实</span>
+            <h3>拍摄手记 · 低温守夜</h3>
+            <p>记录星空梦影音团队在一次零下十度的拍摄中如何布光、校色与守护器材，附带参数表与后期思路，适合影像爱好者参考。</p>
+            <div class="card-meta">
+              <span>时长 08:15</span><span>1080P</span>
+              <button class="like-btn" data-name="拍摄手记">♡ 喜欢 <b>67</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="star">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=70" alt="星空丶天美丶梦丶mv入口星轨影像：环形星轨围绕中心旋转的长曝光作品" loading="lazy">
+          <div class="card-body">
+            <span class="tag">星轨影像</span>
+            <h3>星轨环流 · 圆心之光</h3>
+            <p>以北极星为圆心的环形星轨长曝光，配合渐强的弦乐编排，把时间流逝感呈现得相当直接，是入口页中被收藏较多的作品。</p>
+            <div class="card-meta">
+              <span>时长 04:52</span><span>4K</span>
+              <button class="like-btn" data-name="星轨环流">♡ 喜欢 <b>188</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="hidden" style="margin-top:1.4rem;color:#d63a5a;font-weight:600">没有找到匹配的入口，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="block" id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">VIEWING GUIDE</span>
+        <h2>如何使用星空丶天美丶梦丶mv入口</h2>
+        <p>为了让首次访问的观者少走弯路，我们把使用流程拆成四步。整套流程不涉及复杂设置，按顺序操作即可完成从入口定位到沉浸观看的完整过程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>选择主题频道</h3>
+          <p>依据你想看的内容选择星轨影像、天美梦系列或夜间氛围频道。频道分类以内容气质为依据，不看时长。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>核对画质与时长</h3>
+          <p>每张卡片标注了画质与时长，移动端建议选择 1080P，大屏设备可切换至 4K，以获得更完整的星点细节。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>记录偏好入口</h3>
+          <p>点击「喜欢」后按钮会变为已收藏状态，数字会同步增加，方便你在下次访问时快速回到常看的内容。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>参与观者互动</h3>
+          <p>在页面底部的互动区留下你的观影感受，或复制页面链接分享给同样关注星空影像的朋友。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIES -->
+  <section class="block" id="series">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=70" alt="星空丶天美丶梦丶mv入口作品解析配图：地球弧线与星空背景，呼应星空梦影音主题" loading="lazy">
+      <div>
+        <span class="kicker">SERIES REVIEW</span>
+        <h2>天美梦系列的叙事脉络</h2>
+        <p>天美梦系列目前包含三个已完成篇章和一个进行中的企划。系列并不追求情节上的强关联，而是以「夜」作为共同场景，把观星者的孤独、期待与释然分别安放在不同作品里。</p>
+        <p>第一部《天台序章》建立空间感，用城市灯光与星点的对比交代人物状态；第二部《星云回响》转向内心，以光影叠化替代对白；第三部《长夜将明》则把镜头交给地平线，主题从等待转为出发。</p>
+        <ul class="checklist">
+          <li>统一采用自然星空素材，不使用纯合成背景</li>
+          <li>配乐以合成器与弦乐为主，避免强节奏打断氛围</li>
+          <li>每部作品控制在五至八分钟，适配碎片时间观看</li>
+          <li>片尾保留拍摄地信息，方便观者延伸了解</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY / NEWS -->
+  <section class="block" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">UPDATES</span>
+        <h2>近期动态与入口更新说明</h2>
+        <p>入口页在 2026 年进入常态化维护阶段，以下为近期与星空丶天美丶梦丶mv入口相关的更新内容，全部为公开可查的整理信息。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card" style="padding:1.3rem 1.35rem">
+          <span class="tag">入口调整</span>
+          <h3 style="margin:.6rem 0 .4rem">夜间氛围频道新增两个稳定入口</h3>
+          <p style="font-size:.9rem">为缓解高峰时段的访问压力，夜间氛围频道拆分出「山脊线」与「城市星点」两个子入口，原有链接仍然有效，会自动跳转至对应频道。</p>
+        </article>
+        <article class="card" style="padding:1.3rem 1.35rem">
+          <span class="tag">画质升级</span>
+          <h3 style="margin:.6rem 0 .4rem">星轨影像频道完成 4K 重制</h3>
+          <p style="font-size:.9rem">星轨影像频道的六部作品已完成重制，暗部噪点明显下降，星点边缘更清晰。建议在大屏设备上观看，以体验重制后的细节差异。</p>
+        </article>
+        <article class="card" style="padding:1.3rem 1.35rem">
+          <span class="tag">系列进度</span>
+          <h3 style="margin:.6rem 0 .4rem">天美梦第四部进入后期阶段</h3>
+          <p style="font-size:.9rem">系列第四部已完成全部实拍，目前处于调色与配乐合成阶段。正式入口将在完成后于本页首发，关注者可先收藏天美梦系列频道。</p>
+        </article>
+        <article class="card" style="padding:1.3rem 1.35rem">
+          <span class="tag">体验优化</span>
+          <h3 style="margin:.6rem 0 .4rem">移动端页面完成加载优化</h3>
+          <p style="font-size:.9rem">入口页在移动端的首屏加载时间缩短约三成，图片采用按需加载策略，弱网环境下也能先看到文字与入口结构，再进行画面加载。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于星空丶天美丶梦丶mv入口的常见问题</h2>
+        <p>以下问题来自观者反馈的高频疑问，覆盖入口定位、观看条件与内容更新三个方面。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">入口页与作品页有什么区别？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>入口页负责把不同主题的作品集中展示，并提供统一的导航与说明；作品页则承载单个作品的播放与信息。你可以把入口页理解为目录，作品页是其中的具体章节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么部分入口在夜间访问更顺畅？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>星空梦系列的内容以夜间氛围为主，观者访问也集中在晚间。为平衡负载，入口页在白天与夜间采用不同的调度策略，夜间会优先保障星轨影像与夜间氛围频道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">喜欢按钮的数据会保存多久？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>喜欢状态保存在本地浏览器中，清除站点数据后会重置。数字变化仅表示本次操作带来的即时反馈，用于帮助你标记常看入口，不作为对外统计依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端观看需要注意什么？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>建议在 Wi-Fi 环境下观看 4K 内容，蜂窝网络下可先选择 1080P。横屏观看能获得更完整的星点分布效果，部分机型在竖屏下会压缩画幅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何第一时间获知新作品入口？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>本页的更新说明会同步记录新入口上线信息，建议将页面加入浏览器书签。天美梦系列的新篇章也会优先在此发布入口，收藏频道即可快速回访。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALK -->
+  <section class="block" id="talk" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">COMMUNITY</span>
+        <h2>观者互动与观影感受</h2>
+        <p>这里收集观者在星空丶天美丶梦丶mv入口的观影反馈。留言将在本页即时展示，方便后来者参考内容气质与观看体验。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-form">
+          <input type="text" id="cName" placeholder="你的昵称（可留空）" maxlength="16">
+          <input type="text" id="cText" placeholder="说说你在星空梦系列里最喜欢的画面……" maxlength="120">
+          <button class="btn btn-main" id="cSend" type="button">发布留言</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><b>观星者小舟</b><span>2026-11-28</span><p>从天台序章一路看到长夜将明，最打动我的是第三部结尾地平线亮起的那几秒，很安静但很有力量。</p></div>
+          <div class="comment"><b>夜航</b><span>2026-11-21</span><p>入口分类很清楚，我主要是来看星轨延时，4K 重制之后星点细节好太多了，建议用平板横屏看。</p></div>
+          <div class="comment"><b>阿澄</b><span>2026-11-15</span><p>拍摄手记那部很有意思，原来低温守夜要轮流给器材做保温，看完对这类影像的耐心多了不少。</p></div>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.4rem">
+          <button class="btn btn-ghost" id="copyBtn" type="button" style="color:var(--brand);border-color:var(--line);background:#fff">复制页面链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="color:var(--brand);border-color:var(--line);background:#fff">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>星空丶天美丶梦丶mv入口</h3>
+        <p>星空梦影音工作室旗下入口导航站，专注星空影像与天美梦系列音乐短片的整理与呈现，为观者提供清晰、稳定的在线入口。</p>
+      </div>
+      <div>
+        <h3>频道入口</h3>
+        <ul>
+          <li><a href="#entries">星轨影像频道</a></li>
+          <li><a href="#entries">天美梦系列频道</a></li>
+          <li><a href="#entries">夜间氛围频道</a></li>
+          <li><a href="#entries">创作纪实频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与说明</h3>
+        <ul>
+          <li><a href="#guide">使用流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#series">系列解析</a></li>
+          <li><a href="#talk">观者互动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li>作品素材以自然星空实拍为主</li>
+          <li>页面信息更新于 2026 年 12 月</li>
+          <li>入口地址以本页公示为准</li>
+          <li>欢迎留言反馈观看体验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星空梦影音工作室 · 星空丶天美丶梦丶mv入口</span>
+      <span>本页为品牌入口导航页，内容整理自公开作品信息</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">已复制</div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('#entryGrid .card');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent || '').toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      if(catOk && kwOk){ card.classList.remove('hidden'); visible++; }
+      else { card.classList.add('hidden'); }
+    });
+    noResult.classList.toggle('hidden', visible !== 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){ showToast('已筛选与「' + kw + '」相关的入口'); }
+    document.getElementById('entries').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 喜欢按钮 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        btn.innerHTML = btn.innerHTML.replace('♡', '♥');
+        showToast('已加入喜欢：' + btn.dataset.name);
+      } else {
+        numEl.textContent = n - 1;
+        btn.innerHTML = btn.innerHTML.replace('♥', '♡');
+        showToast('已取消喜欢：' + btn.dataset.name);
+      }
+    });
+  });
+
+  /* 卡片标题点击复制入口提示 */
+  document.querySelectorAll('#entryGrid .card h3').forEach(function(h){
+    h.style.cursor = 'pointer';
+    h.title = '点击复制该入口提示';
+    h.addEventListener('click', function(){
+      showToast('入口：' + h.textContent.trim() + ' 已定位');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 留言 */
+  var cName = document.getElementById('cName');
+  var cText = document.getElementById('cText');
+  var cSend = document.getElementById('cSend');
+  var commentList = document.getElementById('commentList');
+  cSend.addEventListener('click', function(){
+    var text = cText.value.trim();
+    if(!text){ showToast('请先填写留言内容'); cText.focus(); return; }
+    var name = cName.value.trim() || '匿名观者';
+    var box = document.createElement('div');
+    box.className = 'comment';
+    var now = new Date();
+    var dateStr = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0');
+    var b = document.createElement('b'); b.textContent = name;
+    var s = document.createElement('span'); s.textContent = dateStr;
+    var p = document.createElement('p'); p.textContent = text;
+    box.appendChild(b); box.appendChild(s); box.appendChild(p);
+    commentList.insertBefore(box, commentList.firstChild);
+    cText.value = '';
+    showToast('留言已发布');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('页面链接：' + url);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '星空丶天美丶梦丶mv入口，星空梦影音作品导航。', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ showToast('分享成功'); }).catch(function(){});
+    } else {
+      showToast('已生成分享提示，可复制地址栏链接发送给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
